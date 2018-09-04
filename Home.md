@@ -35,5 +35,5 @@ You might then wish to add External Examiners. If you are using remote authentic
 Once you have configured the basics of your system, you will want to begin to get it to work for you. You might want to explore next:
 
 * Working with Staff Workloads
-* Setting and Managing Task Reminders
+* [Setting and Managing Task Reminders](https://github.com/profcturner/WAM/wiki/Task-Reminders)
 * [Working with Assessments](https://github.com/profcturner/WAM/wiki/Handling-Assessments-and-Sign-offs)
