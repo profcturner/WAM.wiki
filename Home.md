@@ -24,7 +24,7 @@ You can also add staff members to your Work Package. WAM supports most external 
 
 ### Programmes and Modules
 
-You will then want to add your Courses / Programmes, and the Modules. It's likely you will use Programmes and Modules in subsequent years, but with tweaks. Don't worry, you can "clone" one year's Work Package to the next and then modify, add and delete as necessary.
+You will then want to add your Courses / Programmes, and the Modules. It's likely you will use Programmes and Modules in subsequent years, but with tweaks. Don't worry, you can "clone" one year's Work Package to the next and then modify, add and delete as necessary. More detailed help on Programmes and Modules can be found [here](https://github.com/profcturner/WAM/wiki/Programmes-and-Modules).
 
 ### External Examiners
 
