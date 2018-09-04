@@ -1,12 +1,22 @@
 # Welcome to the WAM wiki
 
-There isn't much here at present. I'm focusing more on development at this time. The code is *generally* fairly well documented.
-
 ## What is WAM?
 
 WAM started life as a Workload Allocation Modeller, although it is now developing to have other features intended to provide support for Academic Schools and Departments. WAM is Free and Open Source, and is designed to be flexible to the needs of many Higher Education Providers.
 
 Note that WAM is not a Workload Allocation Model. The Model is the decision of that School or Department, and WAM is capable of embracing, measuring and facilitating a wide range of Models.
+
+## Key Aims and Features
+
+WAM is designed to promote transparency in Workload Allocation, to help initiatives such as Athena Swan or for other reasons.
+
+* Show workloads across peer groups to those peer groups, compensating for PT staff;
+* Show work that needs to be allocated;
+* Make it easy to produce detailed apportioned Teaching Allocations;
+* Allow departments to easily implement policy in terms of hour weightings and to game these;
+* Set tasks to help staff schedule their time effectively and to view Task completion;
+* Handle examinations, coursework and workflows associated with them;
+* Allow different categories of staff and External Examiners common visibility of Modules and associated data.
 
 ## Basics
 
