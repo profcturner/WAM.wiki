@@ -5,6 +5,7 @@
 * [Staff Workload](https://github.com/profcturner/WAM/wiki/Staff-Workload)
   * [Activities](https://github.com/profcturner/WAM/wiki/Activities)
   * [Teaching Allocation](https://github.com/profcturner/WAM/wiki/Module-Staff-Allocation)
+  * [Designing a Model](https://github.com/profcturner/WAM/wiki/Designing-a-Model)
 * [Task Reminders](https://github.com/profcturner/WAM/wiki/Task-Reminders)
 * [Assessment Handling](https://github.com/profcturner/WAM/wiki/Handling-Assessments-and-Sign-offs)
 
