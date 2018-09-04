@@ -1,3 +1,14 @@
 [Home](https://github.com/profcturner/WAM/wiki)
 * Configuration
-  * [Work Package](https://github.com/profcturner/WAM/wiki/Work-Packages)
+  * [Work Packages](https://github.com/profcturner/WAM/wiki/Work-Packages)
+  * [Programmes and Modules](https://github.com/profcturner/WAM/wiki/Programmes-and-Modules)
+* [Staff Workload](https://github.com/profcturner/WAM/wiki/Staff-Workload)
+  * [Activities](https://github.com/profcturner/WAM/wiki/Activities)
+  * [Teaching Allocation](https://github.com/profcturner/WAM/wiki/Module-Staff-Allocation)
+* [Task Reminders](https://github.com/profcturner/WAM/wiki/Task-Reminders)
+* [Assessment Handling](https://github.com/profcturner/WAM/wiki/Handling-Assessments-and-Sign-offs)
+
+***
+
+* [Technical Documentation](https://github.com/profcturner/WAM/wiki/Technical-Documentation)
+  * [Cron Configuration](https://github.com/profcturner/WAM/wiki/Cron-Configuration)
