@@ -36,5 +36,4 @@ Once you have configured the basics of your system, you will want to begin to ge
 
 * Working with Staff Workloads
 * Setting and Managing Task Reminders
-* Working with Assessments
-
+* [Working with Assessments](https://github.com/profcturner/WAM/wiki/Handling-Assessments-and-Sign-offs)
