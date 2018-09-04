@@ -1,4 +1,4 @@
-# Welcome to the WAM
+# Welcome to the WAM wiki
 
 There isn't much here at present. I'm focusing more on development at this time. The code is *generally* fairly well documented.
 
