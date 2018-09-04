@@ -14,7 +14,7 @@ The process of download and installing WAM will be discussed elsewhere. Supposin
 
 ### Work Packages
 
-You will need to create a WorkPackage. This allows you to segment activity both to collections of people, and to time periods. Mostly a package will be used to define the work of an individual department for an individual academic year.
+You will need to create a WorkPackage. This allows you to segment activity both to collections of people, and to time periods. Mostly a package will be used to define the work of an individual department for an individual academic year. More detailed help on Work Packages can be found [here](https://github.com/profcturner/WAM/wiki/Work-Packages).
 
 ### Staff Groups and Members
 
