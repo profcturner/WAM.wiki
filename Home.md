@@ -13,7 +13,8 @@ WAM is designed to promote transparency in Workload Allocation, to help initiati
 * Show workloads across peer groups to those peer groups, compensating for PT staff;
 * Show work that needs to be allocated;
 * Make it easy to produce detailed apportioned Teaching Allocations;
-* Allow departments to easily implement policy in terms of hour weightings and to game these;
+* Allow departments to easily implement policy in terms of hour weightings and to model these;
+* Encourage staff and management to critically reflect on workload assumptions;
 * Set tasks to help staff schedule their time effectively and to view Task completion;
 * Handle examinations, coursework and workflows associated with them;
 * Allow different categories of staff and External Examiners common visibility of Modules and associated data.
