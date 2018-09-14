@@ -1,5 +1,6 @@
 [Home](https://github.com/profcturner/WAM/wiki)
 * Configuration
+  * [Initial Configuration](https://github.com/profcturner/WAM/wiki/Initial-Configuration)
   * [Work Packages](https://github.com/profcturner/WAM/wiki/Work-Packages)
   * [Programmes and Modules](https://github.com/profcturner/WAM/wiki/Programmes-and-Modules)
 * [Staff Workload](https://github.com/profcturner/WAM/wiki/Staff-Workload)
