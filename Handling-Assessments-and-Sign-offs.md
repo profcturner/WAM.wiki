@@ -1,5 +1,7 @@
 WAM contains code that allows coursework and examinations to be uploaded and signed off by various stakeholders. This provides some documentation on how to achieve this.
 
+There is a screencast showing some of the Assessment features on [YouTube](https://youtu.be/pmPazMapszE).
+
 ## The Modules Index
 
 If you click on the _Modules_ tab on the menu bar you will see the index of modules for the Work Package you are working in. You may want to just check that the Work Package shown at the top is correct. WAM will warn you if the package you are working in is in the future or the past, which may suggest you need to update it.
