@@ -6,6 +6,8 @@ With suggested timings, staff will get a weekly email with their outstanding tas
 
 Once colleagues self-certify completion of the task they will no longer be reminded around this staff.
 
+There is a screencast explaining some of the Task feature on [YouTube](https://youtu.be/FO77affsmw4).
+
 ## Creating a New Task
 
 Tasks can be added from the Admin Interface. They need a snappy name, a category, and some details. The details field will automatically hyperlink any URLs you use in there, so feel free to help your colleagues by signposting them to exactly where they need to go to complete their Task.
