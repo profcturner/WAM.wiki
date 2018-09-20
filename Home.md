@@ -24,6 +24,8 @@ WAM is designed to help staff understand their, and other team member's contribu
 * Enables staff to see how their time is spent, and help their development and focus on student centred activities;
 * Addresses common Student Survey concerns about assessment and feedback by causing staff to consider those hours spend explicitly.
 
+There is a very basic screencast of some of the Workload features on [YouTube](https://youtu.be/OKo8dTMy9EE)
+
 ### Task Management
 
 WAM can help staff be aware of Task priorities, manage their time, and self certify completion. Busy Academic teams often have many diverse tasks and goals and demands on their time. It can be hard to even remember which tasks need to happen, when, and when we did them.
