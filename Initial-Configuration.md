@@ -1,45 +1,21 @@
-# Initial Configuration
+## Basics
 
-The precise details of installing a Django app under your web server will depend a bit by Web Server and Operating System.
+The process of download and installing WAM will be discussed elsewhere. Supposing you have it installed, with a Superuser account, you now need to configure it. Much of the detailed configuration is tucked away in the _Admin Interface_ at the bottom.
 
-## Operating System and Environment
+### Work Packages
 
-First you will need to select an Operating System and Environment. Django apps can run on most Operating Systems, with most Web Servers and with most Database Backends.
+You will need to create a WorkPackage. This allows you to segment activity both to collections of people, and to time periods. Mostly a package will be used to define the work of an individual department for an individual academic year. More detailed help on Work Packages can be found [here](https://github.com/profcturner/WAM/wiki/Work-Packages).
 
-One possibility is Debian GNU/Linux, in which case, install
+### Staff Groups and Members
 
-`aptitude install apache2 python3-django libapache2-mod-wsgi-py3`
+You will then want to define one or more staff groups. This could be, for instance "Engineering Academic Staff" or "Computing Technical Staff" or really, whatever you need. Try to use Groups that are aligned with Work Packages. For instances, Work Packages could be "Engineering 2017/2018" or "Computing 2016/2017". The same groups of staff may be used across packages, but it is suggested you do this only chronologically.
 
-will probably get most of the packages you want. On a Debian system, custom software should be installed under
+You can also add staff members to your Work Package. WAM supports most external authentication that would be typically used in Universities to work with your institutions single sign on.
 
-`/usr/local/share`
+### Programmes and Modules
 
-so you should unpack the code there. But the precise details vary. You might find [this example](https://jb-blog.readthedocs.io/en/latest/posts/0013-deploy-django-app.html) useful.
+You will then want to add your Courses / Programmes, and the Modules. It's likely you will use Programmes and Modules in subsequent years, but with tweaks. Don't worry, you can "clone" one year's Work Package to the next and then modify, add and delete as necessary. More detailed help on Programmes and Modules can be found [here](https://github.com/profcturner/WAM/wiki/Programmes-and-Modules).
 
-## Initial Configuration
+### External Examiners
 
-Once you have the software installed, you should edit `settings.py` to at least change the secret, and probably your database to the values you desire. Details [here](https://docs.djangoproject.com/en/2.1/ref/settings/). Note that out of the box the choice will be sqlite, which may be a poor choice for production.
-
-You will need to create the database schema, do this with
-
-`python3 manage.py migrate`
-
-while in the directory with `manage.py`. This creates the schema, but you may find it useful to populate some very basic default configuration. This can be done with
-
-`python3 manage.py populate_database --add-core-config -v 3`
-
-which will add some Categories, Activity Types, Module Sizes and a basic AssessmentState workflow.
-
-## Adding Test Data
-
-You may find it useful to populate some test data to let you play with the system. You can do this with
-
-`python3 manage.py populate_database --add-test-data -v 3`
-
-which will create a WorkPackage, and a Group and some staff, by default using "TEST" as a prefix. You can use the optional --test-prefix to change this, which can be useful if you want several distinct test data sets. The users created can't log in directly.
-
-## Adding a Super User
-
-`python3 manage.py create_superuser`
-
-will create a superuser account. You should now be able to login, but may not be able to see anything. Click on the *Admin Interface* and go to Users. Add your Superuser account to the Groups you want to be able to see (particularly if you created test data above). You should now be able to see and manipulate data.
+You might then wish to add External Examiners. If you are using remote authentication (single sign-on), you will need to have your External Examiners added to that system too.
