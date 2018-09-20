@@ -2,6 +2,10 @@
 
 The precise details of installing a Django app under your web server will depend a bit by Web Server and Operating System.
 
+## Downloading the Code
+
+You can download the code using git itself, or download one of the formal [releases](https://github.com/profcturner/WAM/releases). I'd only recommend using git itself if you know what you are doing with that tool.
+
 ## Operating System and Environment
 
 First you will need to select an Operating System and Environment. Django apps can run on most Operating Systems, with most Web Servers and with most Database Backends.
