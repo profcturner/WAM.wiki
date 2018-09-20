@@ -2,8 +2,6 @@
 
 WAM started life as a Workload Allocation Modeller, although it is now developing to have other features intended to provide support for Academic Schools and Departments. WAM is Free and Open Source, and is designed to be flexible to the needs of many Higher Education Providers.
 
-WAM is Free and Open Source Software.
-
 ## The Problem
 
 Ensuring a fair and transparent allocation of work to Academic Teams can be hard work, and is often managed in spreadsheets which eventually get distributed, or on paper or similar media. WAM is designed to help with this task, and let you design and implement a Model for your staff workload. The results are easy for all team members to see and to understand, and are intended to make it easy for all the important contributions of team members to be recognised to produce a fair and equitable environment.
