@@ -36,6 +36,8 @@ WAM can help staff be aware of Task priorities, manage their time, and self cert
 * Staff can self certify completion, so that they will receive no more reminders for that task.
 * Staff members can see when they completed past tasks and help them prepare for promotion or other advancement.
 
+There is a very basic screencast explaining some of the Task feature on [YouTube](https://youtu.be/FO77affsmw4).
+
 ### Assessment Handling
 
 * Allows Exams, Coursework, Solutions and other assessment items to be securely uploaded.
