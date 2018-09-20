@@ -1,5 +1,3 @@
-# Welcome to the WAM wiki
-
 ## What is WAM?
 
 WAM started life as a Workload Allocation Modeller, although it is now developing to have other features intended to provide support for Academic Schools and Departments. WAM is Free and Open Source, and is designed to be flexible to the needs of many Higher Education Providers.
