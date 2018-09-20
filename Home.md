@@ -45,6 +45,8 @@ There is a very basic screencast explaining some of the Task feature on [YouTube
 * Allows workflow for Moderation by other team members, and External Examination to Quality Assure materials.
 * Notifies key stakeholders when they can take another step within the workflow.
 
+There is a very basic screencast showing some of the Assessment features on [YouTube](https://youtu.be/pmPazMapszE).
+
 ## More Details
 
 More help and explanation can be found for these.
