@@ -20,6 +20,25 @@ will probably get most of the packages you want. On a Debian system, custom soft
 
 so you should unpack the code there. But the precise details vary. You might find [this example](https://jb-blog.readthedocs.io/en/latest/posts/0013-deploy-django-app.html) useful.
 
+## Alternative Installation, using a venv
+
+Especially if you are installing a test version, you might want to use a Python Virtual Environment.
+
+`python3 -m venv venvWAM`
+
+You can enter the virtual environment with
+
+`source venvWAM/bin/activate`
+
+You can install Django in your virtual environment - this allows you greater control over Django and any other Python versioning.
+
+`pip3 install django`
+
+
+
+
+ 
+
 ## Initial Configuration
 
 Once you have the software installed, you should edit `settings.py` to at least change the secret, and probably your database to the values you desire. Details [here](https://docs.djangoproject.com/en/2.1/ref/settings/). Note that out of the box the choice will be sqlite, which may be a poor choice for production.
