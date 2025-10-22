@@ -2,10 +2,6 @@
 
 The precise details of installing a Django app under your web server will depend a bit by Web Server and Operating System.
 
-## Downloading the Code
-
-You can download the code using git itself, or download one of the formal [releases](https://github.com/profcturner/WAM/releases). I'd only recommend using git itself if you know what you are doing with that tool.
-
 ## Operating System and Environment
 
 First you will need to select an Operating System and Environment. Django apps can run on most Operating Systems, with most Web Servers and with most Database Backends.
@@ -34,13 +30,15 @@ You can install Django in your virtual environment - this allows you greater con
 
 `pip3 install django django-utils`
 
-Now you can pull down the software with git, or by downloading the zip.
+## Downloading the Code
+
+You can download the code using git itself, or download one of the formal [releases](https://github.com/profcturner/WAM/releases). I'd only recommend using git itself if you know what you are doing with that tool.
 
 `python3 manage.py check` may be useful in ensuring everything is installed as needed.
 
 ## Initial Configuration
 
-Once you have the software installed, you should edit `settings.py` to at least change the secret, and probably your database to the values you desire. Details [here](https://docs.djangoproject.com/en/2.1/ref/settings/). Note that out of the box the choice will be sqlite, which may be a poor choice for production.
+Once you have the software installed, you should edit `settings.py` to at least change the secret, and probably your database to the values you desire. Details [here](https://docs.djangoproject.com/en/2.1/ref/settings/). Note that out of the box the choice will be sqlite, which may be a poor choice for production, but ideal for some local testing.
 
 You will need to create the database schema, do this with
 
