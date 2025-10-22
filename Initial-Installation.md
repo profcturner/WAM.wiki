@@ -32,12 +32,7 @@ You can enter the virtual environment with
 
 You can install Django in your virtual environment - this allows you greater control over Django and any other Python versioning.
 
-`pip3 install django`
-
-
-
-
- 
+`pip3 install django django-utils`
 
 ## Initial Configuration
 
@@ -63,6 +58,12 @@ which will create a WorkPackage, and a Group and some staff, by default using "T
 
 ## Adding a Super User
 
-`python3 manage.py create_superuser`
+`python3 manage.py createsuperuser`
+
+If you wish to run a development server
+
+`python3 manage.py runserver`
+
+
 
 will create a superuser account. You should now be able to login, but may not be able to see anything. Click on the *Admin Interface* and go to Users. Add your Superuser account to the Groups you want to be able to see (particularly if you created test data above). You should now be able to see and manipulate data.
