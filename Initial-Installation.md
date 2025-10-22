@@ -34,6 +34,10 @@ You can install Django in your virtual environment - this allows you greater con
 
 `pip3 install django django-utils`
 
+Now you can pull down the software with git, or by downloading the zip.
+
+`python3 manage.py check` may be useful in ensuring everything is installed as needed.
+
 ## Initial Configuration
 
 Once you have the software installed, you should edit `settings.py` to at least change the secret, and probably your database to the values you desire. Details [here](https://docs.djangoproject.com/en/2.1/ref/settings/). Note that out of the box the choice will be sqlite, which may be a poor choice for production.
