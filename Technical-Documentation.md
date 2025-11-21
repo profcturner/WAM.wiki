@@ -21,3 +21,7 @@ If you are updating WAM you can pull down new code with `git pull` or pulling do
 `python3 manage.py migrate`
 
 Make sure you have a strategy for backing up your database (and the rest of your server). This is again outside the scope of this guide.
+
+## Azure Authentication
+
+You may wish to hook directly into Azure authentication. This feature is being added, and documentation for it is [here](https://github.com/profcturner/WAM/wiki/ADFS---Azure-Authentication).
