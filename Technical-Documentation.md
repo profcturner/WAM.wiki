@@ -10,6 +10,10 @@ Installing those is beyond the scope of this documentation, but you could do wor
 
 WAM itself can be retrieved from it's GitHub repository (where you are readying this guide). Again, if you, or your IT staff don't know how, you can consider contacting me for consultancy, or ask for the rates to run WAM as a hosted service.
 
+## WAM Settings
+
+You can configure much of WAM from the Web UI itself, but there are some settings you may want to adjust in the installation, especially those from `settings.py`. You can find details of those [here](https://github.com/profcturner/WAM/wiki/WAM-Custom-Configuration-Values).
+
 ## Cron Configuration
 
 For WAM to be most effective, there are command line tasks that should be run daily, or more or less frequently as you decide. A sample, commented file for depositing in cron.d is available [here](https://github.com/profcturner/WAM/wiki/Cron-Configuration).
