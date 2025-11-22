@@ -17,3 +17,4 @@
   * [Cron Configuration](https://github.com/profcturner/WAM/wiki/Cron-Configuration)
   * [Azure Authentication](https://github.com/profcturner/WAM/wiki/ADFS---Azure-Authentication)
   * [WAM Configuration Settings](https://github.com/profcturner/WAM/wiki/WAM-Custom-Configuration-Values)
+  * [Logging Configuration](https://github.com/profcturner/WAM/wiki/Logging-Configuration)
