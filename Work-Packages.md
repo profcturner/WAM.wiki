@@ -26,6 +26,10 @@ Packages with **Hidden** status cannot be selected by members of staff unless th
 
 You will need to select at least one group of staff that will be handled by this package. It's normal to have a Group of staff, like Engineering Academic Staff that will be used across several packages.
 
+It is possible to have multiple groups within a package. These groups can have distinct staff, but equally you may choose to have staff in two or more groups.
+
+Think of groups as cohorts of staff within the package for which you might want to make fair comparisons across them.
+
 ### Other Assumptions
 
 WAM will also then require roughly what 100% load looks like in terms of hours, how many days a week your staff work for a full FTE staff member and the number of working days. While it is understood that Academic staff often have flexibility, these norms are used for certain calculations, particularly if you are using the Projects feature.
