@@ -54,4 +54,16 @@ Your sign off will trigger an email to relevant parties, as well. If you have re
 
 **Please note that by default WAM is configured to only send email notifications in usual working hours, so email notifications may be delayed if you create a sign off outside these hours.**
 
+## The Programmes Page
+
+The **Programmes** page may be useful to show you what courses are involved in the curriculum in which you are involved, and contact details for Programme Directors.
+
+## The Tasks Page
+
+The **Tasks** page is used to create task reminders for staff. These are used to help create periodic email reminders until tasks are completed to assist in time management. It is possible that tasks have been allocated to you for this purpose, and if so they will appear here. You may self certify completion of any task to stop the reminders being issued to you.
+
+You will only be able to create new tasks for yourself, should that be helpful.
+
+**Please note that by default WAM will send a scheduled reminder on a Monday morning, only with follow ups in the week if a task is close to its deadline.**
+
 
