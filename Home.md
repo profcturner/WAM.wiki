@@ -1,3 +1,10 @@
+# Main help links
+
+Please choose from these links for specific help for your role
+
+* For **External Examiners**, guidance is available [here](https://github.com/profcturner/WAM/wiki/External-Examiner-Guidance).
+
+
 ## What is WAM?
 
 WAM started life as a Workload Allocation Modeller, although it is now supports the workflows around moderation and external examination of assessment, and has other features intended to provide support for Academic Schools and Departments. WAM is Free and Open Source, and is designed to be flexible to the needs of many Higher Education Providers.
