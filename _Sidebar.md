@@ -5,8 +5,10 @@
 **User Help**
 
 * [Help for External Examiners](https://github.com/profcturner/WAM/wiki/External-Examiner-Guidance)
-* Help with Assessment Features
-  * [For Academic Staff](https://github.com/profcturner/WAM/wiki/Module-Coordinator-Guidance-(for-Assessment))
+* Help for Academic Staff
+  * [On Assessment](https://github.com/profcturner/WAM/wiki/Module-Coordinator-Guidance-(for-Assessment))
+* Help for School Leaders and Managers
+  * [On Workload](https://github.com/profcturner/WAM/wiki/Allocating-Workload-Guidance)
 
 ***
 
