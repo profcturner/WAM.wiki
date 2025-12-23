@@ -8,6 +8,7 @@
 * Help for Academic Staff
   * [On Workload](https://github.com/profcturner/WAM/wiki/Academic-Staff-Workload-Guidance)
   * [On Assessment](https://github.com/profcturner/WAM/wiki/Module-Coordinator-and-Moderator-Assessment-Guidance)
+  * [On Tasks](https://github.com/profcturner/WAM/wiki/Tasks-Guidance)
 * Help for School Leaders and Managers
   * [On Workload](https://github.com/profcturner/WAM/wiki/Allocating-Workload-Guidance)
   * [On Assessment](https://github.com/profcturner/WAM/wiki/Assessment-Workflow-Guidance)
