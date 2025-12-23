@@ -9,6 +9,7 @@ Please choose from these links for specific help for your role
 * For **School Leadership and Management**,
   * guidance on using WAM for assessment workflows is available [here](https://github.com/profcturner/WAM/wiki/Assessment-Workflow-Guidance)
   * guidance on using WAM to allocate workload is available [here](https://github.com/profcturner/WAM/wiki/Allocating-Workload-Guidance)
+  * guidance on using WAM for task tracking is available [here](https://github.com/profcturner/WAM/wiki/Creating-Tasks-Guidance)
 
 ## What is WAM?
 
