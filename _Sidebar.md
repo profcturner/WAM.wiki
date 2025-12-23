@@ -1,5 +1,7 @@
 [Home](https://github.com/profcturner/WAM/wiki)
 
+[What is WAM?](https://github.com/profcturner/WAM/wiki/What-is-WAM%3F)
+
 **User Help**
 
 * [Help for External Examiners](https://github.com/profcturner/WAM/wiki/External-Examiner-Guidance)
