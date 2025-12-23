@@ -1,6 +1,6 @@
 [Home](https://github.com/profcturner/WAM/wiki)
 
-** User Help **
+**User Help**
 
 * [Help for External Examiners](https://github.com/profcturner/WAM/wiki/External-Examiner-Guidance)
 * Help with Assessment Features
