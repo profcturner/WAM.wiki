@@ -9,3 +9,7 @@ Please choose from these links for specific help for your role
 ## What is WAM?
 
 More details of what WAM is and what it can do are [here](https://github.com/profcturner/WAM/wiki/What-is-WAM%3F).
+
+## Other Help
+
+Other information and Help is available from the links on the right hand side of the screen.
