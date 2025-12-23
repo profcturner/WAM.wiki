@@ -1,5 +1,3 @@
-# External Examiner Guidance
-
 If you are an External Examiner who has access to a WAM system, these notes may be helpful in explaining how WAM works and how you can complete your tasks within it.
 
 While WAM has other functions, for External Examiners it is used almost entirely to allow you to have oversight of the internal Quality Assurance (QA) processes around the setting and moderation of assessments, and also to allow you to request changes to assessments, and/or sign them off when they are ready.
@@ -48,9 +46,11 @@ As noted above, sign offs are an important part of the process, for two main rea
 
 You may or may not have to upload resources, such as moderation forms, but once you have staged these as described above, you should sign them off by clicking on the appropriate link.
 
-The form that opens will provide you with some guidance for this stage of the process, and a list of opens that are available to you. For instance, this might be to request changes, or to signal your acceptance of the materials. You should provide a brief (or more detailed) comment that will be available to all those stakeholders within the QA process for this module.
+The form that opens will provide you with some guidance for this stage of the process, and a list of options that are available to you. For instance, this might be to request changes, or to signal your acceptance of the materials. You should provide a brief (or more detailed) comment that will be available to all those stakeholders within the QA process for this module.
 
 Your sign off will trigger an email to relevant parties, as well. If you have requested changes you should be notified when these have been made.
+
+**As noted, sign offs should be considered permanent, but if you really have made a mistaken sign off, contact your admin team.**
 
 **Please note that by default WAM is configured to only send email notifications in usual working hours, so email notifications may be delayed if you create a sign off outside these hours.**
 
