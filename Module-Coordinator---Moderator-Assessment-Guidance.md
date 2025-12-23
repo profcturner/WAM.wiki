@@ -1,6 +1,4 @@
-# Module Coordinator Guidance (for Assessment)
-
-If you are a Module Coordinator who has access to a WAM system, these notes may be helpful in explaining how WAM works and how you can complete your tasks within it.
+If you are a Module Coordinator or Module Moderator who has access to a WAM system, these notes may be helpful in explaining how WAM works and how you can complete your tasks within it.
 
 This guidance is specific to how to use WAM for internal Quality Assurance (QA) processes around the setting and moderation of assessments.
 
@@ -35,6 +33,8 @@ It also allows you to contribute to the QA process, through a mixture of assessm
 
 As a Module Coordinator, you are likely to have to kick off the QA process by uploading resources and signing them off. However, you may ask other teaching team members to upload resources ready for your sign off.
 
+As a Module Moderator, you may first be notified that materials are ready for moderation and visit these for your consideration. That may involve uploading resources (such as moderation forms) and signing off your moderation decision.
+
 ## Assessment resources
 
 Assessment resources are usually a mixture of documents that may be assessment briefs to students, or marking schemes for colleagues, and/or moderation forms.
@@ -50,11 +50,13 @@ As noted above, sign offs are an important part of the process, for two main rea
 
 You may or may not have to upload resources, such as assessment briefs, or various forms, but once you have staged these as described above, you should sign them off by clicking on the appropriate link.
 
-The form that opens will provide you with some guidance for this stage of the process, and a list of options that are available to you. Initially this is likely to simply be that you sign off the materials, but later you will be able to signoff other stages depending on the decisions of module moderators and external examiners.
+The form that opens will provide you with some guidance for this stage of the process, and a list of options that are available to you. Initially, as a Module Coordinator, this is likely to simply be that you sign off the materials, but later you will be able to signoff other stages depending on the decisions of module moderators and external examiners.
 
 You should provide a brief (or more detailed) comment that will be available to all those stakeholders within the QA process for this module.
 
 Your sign off will trigger an email to relevant parties, as well. If you have requested changes you should be notified when these have been made.
+
+If you are a Module Moderator, you are likely to have to decide whether you want to request changes to assessments, or accept them for onward QA steps (for instance, to go to an External Examiner).
 
 **Please note that sign offs should be considered permanent. However, if it is really vital that a mistaken sign off be reversed, please contact your admin team.**
 
