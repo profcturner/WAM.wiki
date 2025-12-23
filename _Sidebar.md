@@ -1,4 +1,15 @@
 [Home](https://github.com/profcturner/WAM/wiki)
+
+** User Help **
+
+* [Help for External Examiners](https://github.com/profcturner/WAM/wiki/External-Examiner-Guidance)
+* Help with Assessment Features
+  * [For Academic Staff](https://github.com/profcturner/WAM/wiki/Module-Coordinator-Guidance-(for-Assessment))
+
+***
+
+**Admin Help**
+
 * Configuration
   * [Initial Installation](https://github.com/profcturner/WAM/wiki/Initial-Installation)
   * [Initial Configuration](https://github.com/profcturner/WAM/wiki/Initial-Configuration)
@@ -12,6 +23,8 @@
 * [Assessment Handling](https://github.com/profcturner/WAM/wiki/Handling-Assessments-and-Sign-offs)
 
 ***
+
+**Technical Help**
 
 * [Technical Documentation](https://github.com/profcturner/WAM/wiki/Technical-Documentation)
   * [Cron Configuration](https://github.com/profcturner/WAM/wiki/Cron-Configuration)
