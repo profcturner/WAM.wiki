@@ -14,7 +14,7 @@ To allow for teaching allocation you should have created all the **programmes** 
 * assessment time;
 * other admin time.
 
-This three way split is based on the observation that when academic staff don't explicitly budget assessment time it can tend to balloon unpredictably. WAM can attempt to make guesses about these times based on module sizes and credits, but you can also set these explicitly for each module. In either case, these values should be considered as a starting point for conversations in peer groups.
+This three way split is based on the observation that when academic staff don't explicitly budget assessment time it can tend to balloon unpredictably. WAM can attempt to make guesses about these times based on module sizes, but you can also set these explicitly for each module. A middle approach is to set the contact hours manually and let WAM try to guess the others. In any case, these values should be considered as a starting point for conversations in peer groups.
 
 **Please note that once programmes and modules have been configured for a year, and their teaching allocation, WAM can **migrate** or roll these forward to the next year as a starting point**.
 
