@@ -26,7 +26,7 @@ You should now ensure that your academic staff are visible in your loads table.
 
 The loads by module page is a great place to start understanding what modules need allocations and to set these. Under, or over allocated modules should be visibly flagged (for instance as red). In the module details, you can add as many people as you wish to a teaching team, giving them each a share of contact time, assessment time, or other admin time as appropriate.
 
-You can also (and should) allocated Module Coordinators and Module Moderators if you are using WAM for assessment workflows.
+You can also (and should) allocate Module Coordinators and Module Moderators if you are using WAM for assessment workflows.
 
 As you make these allocations, you can consult the loads by staff and load charts to understand how load is being distributed fairly.
 
