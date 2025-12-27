@@ -28,20 +28,25 @@ LOGGING = {
             "formatter": "default",
             "filename": "./django.log",
         }
+        "mail_admins": {
+            "level": "ERROR",
+            "class": "django.util.log.AdminEmailHandler",
+            "include_html": True,
+        },
     },
     "root": {
-        "handlers": ["console"],
+        "handlers": ["console", "mail_admins"],
         "level": "DEBUG",
         'formatter': 'default',
     },
     "loggers": {
         "django": {
-            "handlers": ["console"],
+            "handlers": ["console", "mail_admins"],
             "level": os.getenv("DJANGO_LOG_LEVEL", "INFO"),
             "propagate": False,
         },
         "loads.management": {
-            "handlers": ["file"],
+            "handlers": ["file", "mail_admins"],
             "level": os.getenv("DJANGO_LOG_LEVEL", "INFO"),
             "propagate": False,
         },
