@@ -13,6 +13,7 @@
   * [On Workload](https://github.com/profcturner/WAM/wiki/Allocating-Workload-Guidance)
   * [On Assessment](https://github.com/profcturner/WAM/wiki/Assessment-Workflow-Guidance)
   * [On Tasks](https://github.com/profcturner/WAM/wiki/Creating-Tasks-Guidance)
+  * [On Permissions](https://github.com/profcturner/WAM/wiki/Understanding-Permissions)
 
 ***
 
