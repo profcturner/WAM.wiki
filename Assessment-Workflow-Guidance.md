@@ -18,6 +18,8 @@ For each programme, you can select one of more external examiners by editing the
 
 For each module, it is recommended you set a **Lead Programme**. If, as often occurs, a module is present in several different programmes in your provision, this will allow WAM to decide which External Examiner has lead responsibility for this module, and which may receive it for information only.
 
+[![Screencast setting up modules](https://img.youtube.com/vi/XpqZTpJUF6Y/0.jpg)](https://www.youtube.com/watch?v=XpqZTpJUF6Y)
+
 ## Brief academic staff and examiners
 
 Your stakeholders should be signposted to WAM, and they can read guidance from the **Help** section on the menu as needed.
