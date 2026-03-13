@@ -66,4 +66,8 @@ You will only be able to create new tasks for yourself, should that be helpful.
 
 **Please note that by default WAM will send a scheduled reminder on a Monday morning, only with follow ups in the week if a task is close to its deadline.**
 
+Click the screencast below for more details.
+
+[![Screencast setting up modules](https://img.youtube.com/vi/JVR_Jpbo3Ew/0.jpg)](https://www.youtube.com/watch?v=JVR_Jpbo3Ew)
+
 
