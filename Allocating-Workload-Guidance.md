@@ -30,6 +30,10 @@ You can also (and should) allocate Module Coordinators and Module Moderators if 
 
 As you make these allocations, you can consult the loads by staff and load charts to understand how load is being distributed fairly.
 
+Click the screencast below for more details.
+
+[![Screencast setting up modules](https://img.youtube.com/vi/qyobdbb4Muw/0.jpg)](https://www.youtube.com/watch?v=qyobdbb4Muw)
+
 ## Custom activities
 
 At its heart, you can allocate as many custom activities as you wish to any member of staff to build up their workload. You can create custom activities from the **activities** page.
@@ -59,3 +63,7 @@ Generators allow for activities to be "mass produced" across a number of members
 Projects were originally envisaged around the use case of major research grants, but they allow for any project that involves a number of colleagues, even potentially spanning years, to auto create activities.
 
 In practice, for research, it can be more optimal to create a custom activity that encompasses all the grants or other activities by the member of staff by agreement.
+
+Click the screencast below for more details.
+
+[![Screencast setting up modules](https://img.youtube.com/vi/j2k5loSxCMs/0.jpg)](https://www.youtube.com/watch?v=j2k5loSxCMs)
