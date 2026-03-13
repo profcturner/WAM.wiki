@@ -18,6 +18,10 @@ This three way split is based on the observation that when academic staff don't 
 
 **Please note that once programmes and modules have been configured for a year, and their teaching allocation, WAM can **migrate** or roll these forward to the next year as a starting point**.
 
+This screencast explains how to set up modules. Programmes are very similar, and not strictly needed for workload allocation.
+
+[![Screencast setting up modules](https://img.youtube.com/vi/XpqZTpJUF6Y/0.jpg)](https://www.youtube.com/watch?v=XpqZTpJUF6Y)
+
 ## Ensure staff are enrolled in the system
 
 You should now ensure that your academic staff are visible in your loads table.
