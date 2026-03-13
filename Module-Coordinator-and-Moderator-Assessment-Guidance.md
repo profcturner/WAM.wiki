@@ -62,3 +62,7 @@ If you are a Module Moderator, you are likely to have to decide whether you want
 
 **Please note that by default WAM is configured to only send email notifications in usual working hours, so email notifications may be delayed if you create a sign off outside these hours.**
 
+Click the screencast below for more details.
+
+[![Screencast setting up modules](https://img.youtube.com/vi/JVR_Jpbo3Ew/0.jpg)](https://www.youtube.com/watch?v=JVR_Jpbo3Ew)
+
