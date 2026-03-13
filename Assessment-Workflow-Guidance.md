@@ -42,3 +42,5 @@ As modules pass various checkpoints in the process, various stakeholders will re
 Necessarily, WAM strictly limits who may access assessment resources. For instance, only allowing Module Coordinators or Module Moderators or External Examiners access various items. It is possible to consigure an **Assessment Team**, for instance school office staff who may need access. These may be views and/or configured, with sufficient permissions from the **Admin** menu.
 
 **Note that, by design, assessment team members are NOT rolled over in migrations. They must be explicitly configured each year.**
+
+[![Screencast setting up modules](https://img.youtube.com/vi/JVR_Jpbo3Ew/0.jpg)](https://www.youtube.com/watch?v=JVR_Jpbo3Ew)
